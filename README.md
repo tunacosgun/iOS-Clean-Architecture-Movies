@@ -135,3 +135,9 @@ MIT License - feel free to use this project for learning purposes.
 - [TMDb API Documentation](https://developers.themoviedb.org/3)
 - [SwiftUI Navigation](https://developer.apple.com/documentation/swiftui/navigation)
 - [Coordinator Pattern](https://www.hackingwithswift.com/articles/175/advanced-coordinator-pattern-tutorial-ios)
+
+
+## Contributors
+
+- Tunahan Coşgun — <info@tunahancosgun.dev>
+- Duygu Durmuş — <duygudurmus12@gmail.com>
